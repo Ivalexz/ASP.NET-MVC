@@ -1,0 +1,24 @@
+﻿@{
+    ViewData ["Title"] = "Car";
+}
+@model List<Car>
+
+<h1>Список автомобілів:</h1>
+@foreach (var car in Model)
+{
+    <div style="margin-bottom: 25px; border-bottom: 2px solid">
+        <p>VIN: @car.VIN</p>
+        <p>Модель: @car.Model</p>
+        <p>Виробник: @car.Manufacturer</p>
+        <p>Рік випуску: @car.Year</p>
+        <p>Колір: @car.Color</p>
+        <p>Ціна: @car.Price</p>
+        <p>Двигун: @car.Engine</p>
+        <p>Пробіг: @car.Kilometrage</p>
+        <p>Тип палива: @car.FuelType</p>
+        <p>Потужність: @car.Horsepower</p>
+        <p>Коробка передач: @car.Transmission</p>
+        <p>Вживаний: @(car.IsUsed ? "Так" : "Ні")</p>
+        <p>Кількість місць: @car.CountOfSeats</p>
+    </div>
+}
